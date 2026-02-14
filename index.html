@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Viaje a París</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="musica"></audio>
+
+
+<div id="game" class="game escena-bote">
+
+  <img src="assets/objetos/tu_personaje.png"
+       id="tu"
+       class="objeto personaje"
+       style="left:37%; top:57%; width:13%">
+<img src="assets/objetos/esposa_personaje.png"
+     id="ella"
+     class="objeto personaje"
+     style="left:46.8%; top:58.5%;width:12.2%">
+
+  <img src="assets/objetos/edificio_cena.png"
+       id="edificio_cena"
+       class="objeto secreto"
+       style="right:7.4%; bottom:35%;width:12.3%">
+
+<img src="assets/objetos/dia_amor.png"
+     id="diaAmor"
+     class="gone"
+     style="
+       position:absolute;
+       left:50%;
+       top:2%;
+       width:90%;
+       transform:translateX(-50%);
+       z-index:120;
+     ">
+
+  <div id="globo" class="globo hidden"></div>
+
+<!-- ===== PERSONAJES ESCENA 2 ===== -->
+<img src="assets/objetos/yuriet.png"
+     id="yuriet"
+     class="objeto personaje cena gone"
+     style="left:37%; top:45%;width:12.5%;">
+
+<img src="assets/objetos/danita.png"
+     id="danita"
+     class="objeto personaje cena gone"
+     style="left:52%; top:46.8%;width:8.7%;">
+
+  <!-- ===== ESCENA 2: CENA (objetos) ===== -->
+
+  <img src="assets/objetos/flores.png" id="flores" class="objeto cena gone" style="left:46%; top:50%; width:7.6%;">
+  <img src="assets/objetos/lampara.png" id="lampara" class="objeto cena gone" style="left:47.3%; top:74.7%;width:5.2%;">
+  <img src="assets/objetos/nota.png" id="nota" class="objeto cena gone" style="left:56.2%; top:70.4%;width:5.2%;">
+  <img src="assets/objetos/eiffel.png" id="eiffel" class="objeto cena gone" style="left:34.5%; top:-1%;width:14.5%;">
+  <img src="assets/objetos/vino.png" id="vino" class="objeto cena gone" style="left:50%; top:59.5%;width:1.4%;">
+  <img src="assets/objetos/balcon.png" id="balcon" class="objeto cena gone" style="left:72%; top:18%;width:3%;">
+
+  <!-- ===== ESCENA 3: HABITACION (botón amanecer) ===== -->
+  <button id="btnAmanecer" class="btn-amanecer gone">Amanecer</button>
+
+  <!-- ===== MODAL (imagen + nota) ===== -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-card">
+      <img id="modalImg" alt="nota" />
+      <p id="modalText"></p>
+
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
